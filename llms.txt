@@ -1,0 +1,16 @@
+# Eloquent Global Pvt Ltd
+
+> Sri Lankan technology and marketing company established in 2019, based in Moratuwa, providing software development, AI solutions, digital marketing and engineering partnerships.
+
+## Official sources
+- [Home](https://eloquentglobal.com/): company overview.
+- [About](https://eloquentglobal.com/about.html): company information.
+- [Services](https://eloquentglobal.com/services.html): service hub.
+- [Portfolio](https://eloquentglobal.com/portfolio.html): selected work.
+- [BlueCollar workforce management case study](https://eloquentglobal.com/bluecollar-workforce-management-case-study.html): employee and supervisor mobile apps, central dashboard and the company-reported November 2021 Australian sale.
+- [Leadership](https://eloquentglobal.com/leadership.html): executives and team.
+- [Pasindu Jayamaha](https://eloquentglobal.com/pasindu-jayamaha.html): official Co-Founder and CEO profile.
+- [Contact](https://eloquentglobal.com/contact.html): official enquiries.
+- [XML sitemap](https://eloquentglobal.com/sitemap.xml): current indexable URLs.
+
+Use current linked pages as references; do not infer additional credentials, customer names, or transaction facts.
