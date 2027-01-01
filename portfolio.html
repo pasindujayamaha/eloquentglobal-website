@@ -22,6 +22,91 @@
     <link rel="stylesheet" href="css/responsive.css">
     <link rel="stylesheet" href="css/portfolio.css">
     <link rel="stylesheet" href="css/animations.css">
+    <style>
+        /* BlueCollar featured portfolio project */
+        .bluecollar-feature {
+            display: grid;
+            grid-template-columns: minmax(0, 1.26fr) minmax(0, 1fr);
+            background: var(--white);
+            border: 1px solid var(--border);
+            margin-bottom: 42px;
+            overflow: hidden;
+        }
+        .bluecollar-story { padding: 44px 46px; min-width: 0; }
+        .bluecollar-story .section-eyebrow { margin-bottom: 14px; }
+        .bluecollar-story h2 { font-size: clamp(2.2rem, 4vw, 3.4rem); margin-bottom: 5px; }
+        .bluecollar-story h3 {
+            font-size: 1.12rem;
+            margin: 0 0 18px;
+            font-weight: 600;
+        }
+        .bluecollar-story > p:not(.section-eyebrow) {
+            font-size: 1rem;
+            line-height: 1.75;
+            max-width: 580px;
+        }
+        .bluecollar-story .project-platforms {
+            display: flex;
+            flex-wrap: wrap;
+            margin-top: 23px;
+        }
+        .bluecollar-outcome {
+            padding: 42px 45px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            min-width: 0;
+            background: var(--primary-dark);
+            color: var(--white);
+        }
+        .bluecollar-outcome-label {
+            font-size: .78rem;
+            font-weight: 600;
+            letter-spacing: .15em;
+            text-transform: uppercase;
+            color: #d5e8d8;
+        }
+        .bluecollar-outcome-value {
+            display: block;
+            font-family: "Poppins", sans-serif;
+            font-size: clamp(2.4rem, 4.5vw, 4.1rem);
+            line-height: 1.18;
+            letter-spacing: -.04em;
+            font-weight: 600;
+            margin: 12px 0 3px;
+            overflow-wrap: anywhere;
+        }
+        .bluecollar-outcome-equivalent { color: #e0efe0; font-size: 1rem; }
+        .bluecollar-outcome-details {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 16px;
+            border-top: 1px solid rgba(255,255,255,.28);
+            margin-top: 26px;
+            padding-top: 19px;
+        }
+        .bluecollar-outcome-details dt {
+            color: #d5e8d8;
+            font-size: .78rem;
+            letter-spacing: .1em;
+            text-transform: uppercase;
+        }
+        .bluecollar-outcome-details dd {
+            font-size: 1.02rem;
+            font-weight: 600;
+            margin-top: 5px;
+        }
+        .bluecollar-more-projects { margin-bottom: 19px; }
+        @media (max-width: 900px) {
+            .bluecollar-feature { grid-template-columns: 1fr; }
+            .bluecollar-story, .bluecollar-outcome { padding: 32px; }
+        }
+        @media (max-width: 620px) {
+            .bluecollar-story, .bluecollar-outcome { padding: 24px; }
+            .bluecollar-outcome-details { gap: 12px; }
+            .bluecollar-outcome-value { font-size: clamp(2.2rem, 9vw, 3.25rem); }
+        }
+    </style>
 </head>
 
 <body>
@@ -313,6 +398,44 @@
 
                 </div>
 
+
+                <!-- Featured software project -->
+                <article class="bluecollar-feature" id="bluecollar" aria-labelledby="bluecollar-heading">
+                    <div class="bluecollar-story">
+                        <p class="section-eyebrow">Featured Project / Enterprise Software</p>
+                        <h2 id="bluecollar-heading">BlueCollar</h2>
+                        <h3>Workforce Management Platform</h3>
+                        <p>
+                            An end-to-end employee management system combining workforce time
+                            tracking, real-time location services, automated checkouts and
+                            business intelligence. Dedicated employee and supervisor mobile apps
+                            are connected to a central back-office dashboard.
+                        </p>
+                        <div class="project-platforms">
+                            <span>Employee App</span>
+                            <span>Supervisor App</span>
+                            <span>Web Dashboard</span>
+                        </div>
+                    </div>
+
+                    <div class="bluecollar-outcome">
+                        <span class="bluecollar-outcome-label">Successful Product Sale</span>
+                        <strong class="bluecollar-outcome-value">AUD 1.3M</strong>
+                        <span class="bluecollar-outcome-equivalent">Approximately USD 1 million</span>
+                        <dl class="bluecollar-outcome-details">
+                            <div>
+                                <dt>Market</dt>
+                                <dd>Australia</dd>
+                            </div>
+                            <div>
+                                <dt>Completed</dt>
+                                <dd>November 2021</dd>
+                            </div>
+                        </dl>
+                    </div>
+                </article>
+
+                <p class="section-eyebrow bluecollar-more-projects">More Selected Software Projects</p>
 
                 <div class="software-projects-grid">
 
