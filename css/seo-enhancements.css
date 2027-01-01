@@ -14,3 +14,9 @@
 @media(max-width:620px){.eg-facts-grid,.eg-case-grid{grid-template-columns:1fr}.eg-facts-section,.eg-case-section{padding:55px 0}.eg-home-case{padding:18px}.eg-context-links div{gap:10px}.eg-breadcrumb{margin-bottom:8px}}
 
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
+
+/* Accessible foregrounds on the light homepage panels. */
+.home-capability-number {color:#52605b}
+.home-principles .centered-section-heading h2 {color:var(--heading)}
+.home-principles .centered-section-heading > p:last-child {color:var(--text)}
+.home-final-cta .section-eyebrow {color:var(--primary-dark)}
