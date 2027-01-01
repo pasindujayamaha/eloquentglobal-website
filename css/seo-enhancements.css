@@ -20,3 +20,8 @@
 .home-principles .centered-section-heading h2 {color:var(--heading)}
 .home-principles .centered-section-heading > p:last-child {color:var(--text)}
 .home-final-cta .section-eyebrow {color:var(--primary-dark)}
+/* Portfolio contrast: verified by Lighthouse on its light/dark cards. */
+.featured-project-content .project-number {color:#52605b}
+.marketing-work-page-section .section-eyebrow {color:#e4f3e7}
+.portfolio-profile-content .section-eyebrow,
+.portfolio-profile-content > p:last-child {color:#fff}
