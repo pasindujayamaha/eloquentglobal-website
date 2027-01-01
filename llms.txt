@@ -8,6 +8,7 @@
 - [Services](https://eloquentglobal.com/services.html): service hub.
 - [Portfolio](https://eloquentglobal.com/portfolio.html): selected work.
 - [BlueCollar workforce management case study](https://eloquentglobal.com/bluecollar-workforce-management-case-study.html): employee and supervisor mobile apps, central dashboard and the company-reported November 2021 Australian sale.
+- [Workforce management software requirements checklist](https://eloquentglobal.com/workforce-management-software-checklist.html): practical planning checklist and downloadable requirements template.
 - [Leadership](https://eloquentglobal.com/leadership.html): executives and team.
 - [Pasindu Jayamaha](https://eloquentglobal.com/pasindu-jayamaha.html): official Co-Founder and CEO profile.
 - [Contact](https://eloquentglobal.com/contact.html): official enquiries.
